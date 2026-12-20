@@ -81,6 +81,7 @@ This is the best for me in MBP.
 * [语雀](https://www.yuque.com/) - 公司级别的文档管理工具。适合存放及管理工作文档，内部集成了部分项目管理工具，逐渐有 notion 化的趋势，也变得越来越易用。
 * [Notion](https://www.notion.so/) - 项目级别的笔记管理工具，可以当做 GTD 工具，项目管理，笔记梳理，攻略收集等等。功能过于强大，还在摸索中，目前就是 markdown 的支持不太友好。
 * [Bear](https://bear.app/) - 简洁美观，支持 markdown, 适合写文章。
+* [ReMynd](https://remyndai.com/) - macOS 桌面应用，为你和你的 AI 代理提供本地照片式记忆（photographic memory），支持本地转录和 MCP。
 * [Quiver](https://happenapps.com/) - ~~适合程序员使用的文档。使用起来很顺手，多种格式，支持 md, latex，可以方便地整理查阅。~~
   * **2020.07 经历了一次非常严重的数据丢失故障。icloud 手滑删除，几乎无法恢复。完全不再推荐，该软件也几乎不再维护。**
 * [Evernote](https://evernote.com/intl/zh-cn) - 功能强大，老牌笔记应用。但个人觉得并不适合程序员使用。
